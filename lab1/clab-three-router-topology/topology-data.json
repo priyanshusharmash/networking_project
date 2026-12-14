@@ -1,0 +1,292 @@
+{
+  "name": "three-router-topology",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-851fe637e9bf",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "linux1": {
+      "index": "0",
+      "shortname": "linux1",
+      "longname": "clab-three-router-topology-linux1",
+      "fqdn": "linux1.three-router-topology.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/linux1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-851fe637e9bf",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/linux1",
+        "clab-node-longname": "clab-three-router-topology-linux1",
+        "clab-node-name": "linux1",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab1/topology.yml",
+        "containerlab": "three-router-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "linux2": {
+      "index": "1",
+      "shortname": "linux2",
+      "longname": "clab-three-router-topology-linux2",
+      "fqdn": "linux2.three-router-topology.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/linux2",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-851fe637e9bf",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/linux2",
+        "clab-node-longname": "clab-three-router-topology-linux2",
+        "clab-node-name": "linux2",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab1/topology.yml",
+        "containerlab": "three-router-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "linux3": {
+      "index": "2",
+      "shortname": "linux3",
+      "longname": "clab-three-router-topology-linux3",
+      "fqdn": "linux3.three-router-topology.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/linux3",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-851fe637e9bf",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/linux3",
+        "clab-node-longname": "clab-three-router-topology-linux3",
+        "clab-node-name": "linux3",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab1/topology.yml",
+        "containerlab": "three-router-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "router1": {
+      "index": "3",
+      "shortname": "router1",
+      "longname": "clab-three-router-topology-router1",
+      "fqdn": "router1.three-router-topology.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/router1",
+      "kind": "frr",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-851fe637e9bf",
+        "clab-node-group": "",
+        "clab-node-kind": "frr",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/router1",
+        "clab-node-longname": "clab-three-router-topology-router1",
+        "clab-node-name": "router1",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab1/topology.yml",
+        "containerlab": "three-router-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "router2": {
+      "index": "4",
+      "shortname": "router2",
+      "longname": "clab-three-router-topology-router2",
+      "fqdn": "router2.three-router-topology.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/router2",
+      "kind": "frr",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::6",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-851fe637e9bf",
+        "clab-node-group": "",
+        "clab-node-kind": "frr",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/router2",
+        "clab-node-longname": "clab-three-router-topology-router2",
+        "clab-node-name": "router2",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab1/topology.yml",
+        "containerlab": "three-router-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "router3": {
+      "index": "5",
+      "shortname": "router3",
+      "longname": "clab-three-router-topology-router3",
+      "fqdn": "router3.three-router-topology.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/router3",
+      "kind": "frr",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.7",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::7",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-851fe637e9bf",
+        "clab-node-group": "",
+        "clab-node-kind": "frr",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab1/clab-three-router-topology/router3",
+        "clab-node-longname": "clab-three-router-topology-router3",
+        "clab-node-name": "router3",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab1/topology.yml",
+        "containerlab": "three-router-topology"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "linux1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:8f:f4:96",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:1e:d2:26",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "linux2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:a2:58:bf",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:27:20:a1",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "linux3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:22:91:e9",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:69:97:ec",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "router1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:cf:e2:9c",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:56:20:b5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "router2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:45:df:2d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:f6:64:d0",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

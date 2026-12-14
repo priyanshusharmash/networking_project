@@ -1,0 +1,31 @@
+---
+router1:
+    username: admin
+    password: admin
+    platform: frr
+    hostname: 172.20.20.5
+router2:
+    username: admin
+    password: admin
+    platform: frr
+    hostname: 172.20.20.6
+router3:
+    username: admin
+    password: admin
+    platform: frr
+    hostname: 172.20.20.7
+linux1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.2
+linux2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.3
+linux3:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.4
