@@ -135,6 +135,7 @@ def test_faliure():
 
 
 def main():
+    
     if len(sys.argv) != 2:
         print(f"{YELLOW}USAGE: python util.py <topology_file> {RESET}")
         exit(1)
