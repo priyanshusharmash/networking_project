@@ -1,0 +1,261 @@
+{
+  "name": "ospf",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-8aec43738eb6",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "l1": {
+      "index": "0",
+      "shortname": "l1",
+      "longname": "clab-ospf-l1",
+      "fqdn": "l1.ospf.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/l1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8aec43738eb6",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/l1",
+        "clab-node-longname": "clab-ospf-l1",
+        "clab-node-name": "l1",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab3/ospf.topology.yml",
+        "containerlab": "ospf"
+      },
+      "port-bindings": [
+      ]
+    },
+    "l2": {
+      "index": "1",
+      "shortname": "l2",
+      "longname": "clab-ospf-l2",
+      "fqdn": "l2.ospf.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/l2",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8aec43738eb6",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/l2",
+        "clab-node-longname": "clab-ospf-l2",
+        "clab-node-name": "l2",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab3/ospf.topology.yml",
+        "containerlab": "ospf"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r1": {
+      "index": "2",
+      "shortname": "r1",
+      "longname": "clab-ospf-r1",
+      "fqdn": "r1.ospf.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/r1",
+      "kind": "frr",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8aec43738eb6",
+        "clab-node-group": "",
+        "clab-node-kind": "frr",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/r1",
+        "clab-node-longname": "clab-ospf-r1",
+        "clab-node-name": "r1",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab3/ospf.topology.yml",
+        "containerlab": "ospf"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r2": {
+      "index": "3",
+      "shortname": "r2",
+      "longname": "clab-ospf-r2",
+      "fqdn": "r2.ospf.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/r2",
+      "kind": "frr",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8aec43738eb6",
+        "clab-node-group": "",
+        "clab-node-kind": "frr",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/r2",
+        "clab-node-longname": "clab-ospf-r2",
+        "clab-node-name": "r2",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab3/ospf.topology.yml",
+        "containerlab": "ospf"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r3": {
+      "index": "4",
+      "shortname": "r3",
+      "longname": "clab-ospf-r3",
+      "fqdn": "r3.ospf.io",
+      "group": "",
+      "labdir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/r3",
+      "kind": "frr",
+      "image": "quay.io/frrouting/frr:10.2.1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::6",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-8aec43738eb6",
+        "clab-node-group": "",
+        "clab-node-kind": "frr",
+        "clab-node-lab-dir": "/home/priyanshu-sharma/AWSProject/lab3/clab-ospf/r3",
+        "clab-node-longname": "clab-ospf-r3",
+        "clab-node-name": "r3",
+        "clab-node-type": "",
+        "clab-owner": "priyanshu-sharma",
+        "clab-topo-file": "/home/priyanshu-sharma/AWSProject/lab3/ospf.topology.yml",
+        "containerlab": "ospf"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:ab:91:9b",
+          "peer": "z"
+        },
+        "z": {
+          "node": "l1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:cf:09:3f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:b8:8a:ef",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:79:3f:54",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:6d:18:93",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:8d:2f:79",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:4a:46:66",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r3",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:e1:2a:01",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:8f:b7:23",
+          "peer": "z"
+        },
+        "z": {
+          "node": "l2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:49:e5:39",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}
