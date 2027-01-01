@@ -1,0 +1,26 @@
+---
+r1:
+    username: admin
+    password: admin
+    platform: frr
+    hostname: 172.20.20.3
+r2:
+    username: admin
+    password: admin
+    platform: frr
+    hostname: 172.20.20.4
+r3:
+    username: admin
+    password: admin
+    platform: frr
+    hostname: 172.20.20.5
+l1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.6
+l2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.2
